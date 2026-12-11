@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Outputs written by the scripts and notebooks
+out/
+figures/
+results/
+notebooks/bifurc_power/_no_slack_prototype_scratch/

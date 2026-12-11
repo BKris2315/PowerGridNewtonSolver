@@ -1,0 +1,89 @@
+{
+  "created_at": "2026-10-27T16:29:24",
+  "project_dir": "/scratch/c_heterogp/c_hetbk_home/repos/GridFixPointAnalysis",
+  "nodes_csv": "states/pantagruel/splits/es_pt_zero_flow_v1/full_redispatched/nodes.csv",
+  "lines_csv": "states/pantagruel/splits/es_pt_zero_flow_v1/full_redispatched/lines.csv",
+  "region_countries": [
+    "GR"
+  ],
+  "cut_line_indices": [
+    854,
+    918,
+    921,
+    4763,
+    4764
+  ],
+  "control_mode": "interface",
+  "control_node_ids": [
+    395,
+    428,
+    430,
+    432,
+    3182,
+    3589,
+    3593,
+    3687
+  ],
+  "generators_only": false,
+  "clamp_generators_at_zero": false,
+  "enforce_total_balance": true,
+  "enforce_region_balance": true,
+  "alpha": 1.0,
+  "ridge": 1e-10,
+  "flow_tol": 1e-05,
+  "region_power_tol": 1e-05,
+  "final_snapshot": {
+    "stage": "redispatch",
+    "iteration": 2,
+    "converged": true,
+    "final_error": 2.8615436903501244e-08,
+    "newton_iterations": 3,
+    "elapsed_seconds": 0.027346957940608263,
+    "max_abs_interface_flow": 3.169257733928177e-10,
+    "max_abs_interface_angle": 7.017053604840839e-12,
+    "region_power_sum": 4.218847493575595e-15,
+    "rest_power_sum": 2.1441337594296783e-10,
+    "total_power_sum": 2.141860022675246e-10
+  },
+  "snapshots": [
+    {
+      "stage": "initial",
+      "iteration": 0,
+      "converged": true,
+      "final_error": 3.901462047525222e-08,
+      "newton_iterations": 1,
+      "elapsed_seconds": 0.0023313818965107203,
+      "max_abs_interface_flow": 5.722703219580096,
+      "max_abs_interface_angle": 0.08270146209692752,
+      "region_power_sum": -13.409995802634352,
+      "rest_power_sum": 13.409995802848698,
+      "total_power_sum": 2.1441337594296783e-10
+    },
+    {
+      "stage": "redispatch",
+      "iteration": 1,
+      "converged": true,
+      "final_error": 3.728396010548868e-08,
+      "newton_iterations": 4,
+      "elapsed_seconds": 0.04900232097133994,
+      "max_abs_interface_flow": 0.0029772620278495938,
+      "max_abs_interface_angle": 4.8474995096192686e-05,
+      "region_power_sum": 1.1324274851176597e-14,
+      "rest_power_sum": 2.1464074961841106e-10,
+      "total_power_sum": 2.1441337594296783e-10
+    },
+    {
+      "stage": "redispatch",
+      "iteration": 2,
+      "converged": true,
+      "final_error": 2.8615436903501244e-08,
+      "newton_iterations": 3,
+      "elapsed_seconds": 0.027346957940608263,
+      "max_abs_interface_flow": 3.169257733928177e-10,
+      "max_abs_interface_angle": 7.017053604840839e-12,
+      "region_power_sum": 4.218847493575595e-15,
+      "rest_power_sum": 2.1441337594296783e-10,
+      "total_power_sum": 2.141860022675246e-10
+    }
+  ]
+}

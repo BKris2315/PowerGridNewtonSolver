@@ -1,0 +1,17 @@
+&Parameters
+Ppc0=0.d0
+Ppc_write1=0.d0
+Ppc_write2=1.d3
+dPpc0=5.d0
+dPpclimit=1.d-12
+/
+&Newton
+ntrial=30 ! number of trials to convergence
+tolf=1.d-6 ! tolerance of the newton method
+/
+&fileName
+extraPfile='nodesextrapower31_2'
+dispFile='dispatch' ! dispatch file
+resFile1='fixedpoint41_2' ! results file
+resFile2='Jmatrix41_2' ! results file
+/

@@ -1,0 +1,18 @@
+{
+  "removed_countries": [
+    "ES",
+    "PT"
+  ],
+  "source_node_count": 3809,
+  "source_line_count": 4944,
+  "output_node_count": 2835,
+  "output_line_count": 3666,
+  "removed_node_count": 974,
+  "removed_line_count": 1278,
+  "boundary_proxy_count": 4,
+  "interface_line_count": 4,
+  "generator_count": 399,
+  "source_power_sum": 2.141860022675246e-10,
+  "output_power_sum": -1.211292328662239e-07,
+  "max_abs_source_angle_residual": 2.5985948248763435e-07
+}

@@ -1,0 +1,18 @@
+# core solver and continuation scripts
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+pypardiso>=0.4  # optional: falls back to scipy.sparse.linalg.spsolve
+# plotting helpers (src/eigenvalues/plot_helper.py) and notebooks
+python-igraph>=0.11
+geopandas>=1.0
+contextily>=1.6
+folium>=0.17
+shapely>=2.0
+pyproj>=3.6
+python-dotenv>=1.0
+# data preprocessing (src/utils/data_preprocessor.py, notebooks/datapreprocessing)
+geopy>=2.4
+tqdm>=4.66
+distinctipy>=1.3
